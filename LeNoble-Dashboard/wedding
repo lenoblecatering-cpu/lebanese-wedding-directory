@@ -1,0 +1,18 @@
+LeNoble-Dashboard/
+│
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── layouts/
+│   ├── lib/
+│   ├── styles/
+│   └── assets/
+│
+├── public/
+│
+├── package.json
+├── .gitignore
+├── vercel.json
+└── README.md
+
+
